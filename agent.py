@@ -19,12 +19,10 @@ def web_search(query: str) -> str:
 
 
 def run_research(topic: str, api_key: str) -> str:
-    llm = LLM(
-        model="groq/openai/gpt-oss-120b",
+        llm = LLM(
+        model="gemini/gemini-3.5-flash-lite",
         api_key=api_key,
         temperature=0.3,
-        max_tokens=3000,
-        reasoning_effort="low",
     )
 
     researcher = Agent(
